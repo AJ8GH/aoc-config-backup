@@ -1,12 +1,10 @@
 package io.github.aj8gh.aok.y${YEAR}.d${DAY}
 
+import getInput
 import io.github.aj8gh.aok.util.DAY_${DAY}
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_1
 import io.github.aj8gh.aok.util.INPUT_PROVIDER_PART_2
-import io.github.aj8gh.aok.util.InputReader.Reader.readExample
-import io.github.aj8gh.aok.util.InputReader.Reader.readInput
 import org.junit.jupiter.params.ParameterizedTest
-import org.junit.jupiter.params.provider.Arguments
 import org.junit.jupiter.params.provider.MethodSource
 import kotlin.test.assertEquals
 
@@ -25,14 +23,9 @@ class Day${DAY}Test {
   companion object {
 
     @JvmStatic
-    private fun inputProviderPart1() = getInput(${EXAMPLE_1}, ${ANSWER_1})
+    private fun inputProviderPart1() = getInput(DAY_${DAY}, ${EXAMPLE_1}, ${ANSWER_1})
 
     @JvmStatic
-    private fun inputProviderPart2() = getInput(${EXAMPLE_2}, ${ANSWER_2})
-
-    private fun getInput(example: ${TYPE}, answer: ${TYPE}) = listOf(
-      Arguments.of(readExample(DAY_${DAY}), example),
-      Arguments.of(readInput(DAY_${DAY}), answer),
-    )
+    private fun inputProviderPart2() = getInput(DAY_${DAY}, ${EXAMPLE_2}, ${ANSWER_2})
   }
 }

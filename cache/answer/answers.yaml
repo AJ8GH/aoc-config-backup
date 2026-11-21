@@ -222,3 +222,35 @@ cache:
       6:
         level1: "6757749566978"
         level2: "10603075273949"
+      7:
+        level1: "1590"
+        level2: "20571740188555"
+      8:
+        level1: "98696"
+        level2: "2245203960"
+      9:
+        level1: "4744899849"
+        level2: null
+  20:
+    days:
+      1:
+        level1: "751776"
+        level2: "42275090"
+      2:
+        level1: "500"
+        level2: "313"
+      3:
+        level1: "280"
+        level2: "4355551200"
+      4:
+        level1: "228"
+        level2: "175"
+      5:
+        level1: "913"
+        level2: "717"
+      6:
+        level1: "6947"
+        level2: "3398"
+      7:
+        level1: "101"
+        level2: null
