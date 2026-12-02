@@ -15,7 +15,7 @@ files:
   dayPrefix: "d"
   modulePrefix: "y-"
 current:
-  year: 20
-  day: 7
-  level: 2
+  year: 26
+  day: 2
+  level: 1
 writeAnswerInCode: false

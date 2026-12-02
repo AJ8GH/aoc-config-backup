@@ -254,3 +254,8 @@ cache:
       7:
         level1: "101"
         level2: null
+  26:
+    days:
+      1:
+        level1: "399060480"
+        level2: "539944710"
