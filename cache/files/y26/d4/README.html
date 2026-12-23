@@ -87,7 +87,7 @@ on Mastodon.
 
 -->
 <body>
-<header><div><h1 class="title-global"><a href="/">Advent of Code</a></h1><nav><ul><li><a href="/2026/about">[About]</a></li><li><a href="/2026/events">[Events]</a></li><li><a href="/2026/shop">[Shop]</a></li><li><a href="/2026/settings">[Settings]</a></li><li><a href="/2026/auth/logout">[Log Out]</a></li></ul></nav><div class="user">Adam Jonas <span class="star-count">6*</span></div></div><div><h1 class="title-event">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="title-event-wrap">//</span><a href="/2026">2026</a><span class="title-event-wrap"></span></h1><nav><ul><li><a href="/2026">[Calendar]</a></li><li><a href="/2026/support">[AoC++]</a></li><li><a href="/2026/sponsors">[Sponsors]</a></li><li><a href="/2026/leaderboard/private">[Leaderboards]</a></li><li><a href="/2026/stats">[Stats]</a></li></ul></nav></div></header>
+<header><div><h1 class="title-global"><a href="/">Advent of Code</a></h1><nav><ul><li><a href="/2026/about">[About]</a></li><li><a href="/2026/events">[Events]</a></li><li><a href="/2026/shop">[Shop]</a></li><li><a href="/2026/settings">[Settings]</a></li><li><a href="/2026/auth/logout">[Log Out]</a></li></ul></nav><div class="user">Adam Jonas <span class="star-count">8*</span></div></div><div><h1 class="title-event">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="title-event-wrap">/^</span><a href="/2026">2026</a><span class="title-event-wrap">$/</span></h1><nav><ul><li><a href="/2026">[Calendar]</a></li><li><a href="/2026/support">[AoC++]</a></li><li><a href="/2026/sponsors">[Sponsors]</a></li><li><a href="/2026/leaderboard/private">[Leaderboards]</a></li><li><a href="/2026/stats">[Stats]</a></li></ul></nav></div></header>
 
 <div id="sidebar">
 <div id="sponsor"><div class="quiet">Our <a href="/2026/sponsors">sponsors</a> help make Advent of Code possible:</div><div class="sponsor"><a href="/2026/sponsors/redirect?url=https%3A%2F%2Falberblanc%2Ecom%2F" target="_blank" onclick="if(ga)ga('send','event','sponsor','sidebar',this.href);" rel="noopener">Alber Blanc</a> - We&apos;re a proprietary trading firm and market maker, active on exchanges worldwide. From Cyprus to the Netherlands, Switzerland and Singapore, our desks span four countries. Markets move in an instant, and so do we.</div></div>
@@ -118,12 +118,35 @@ o??v???y
 <p>So, in this example, the total number of instructions required to produce every barcode is <code><em>16</em></code> (3 + 2 + 5 + 4 + 1 + 1).</p>
 <p>Figure out the fewest number of instructions required to reprint each barcode in the list. <em>What is the total number of required instructions?</em></p>
 </article>
-<p>To begin, <a href="4/input" target="_blank">get your puzzle input</a>.</p>
-<form method="post" action="4/answer"><input type="hidden" name="level" value="1"/><p>Answer: <input type="text" name="answer" autocomplete="off"/> <input type="submit" value="[Submit]"/></p></form>
+<p>Your puzzle answer was <code>7990</code>.</p><article class="day-desc"><h2 id="part2">--- Part Two ---</h2><p>You give the Elves the barcode printer instructions, but there seems to have been a miscommunication. That document they gave you wasn't a list of barcodes - it was <em>one barcode</em>. They aren't sure how all the random newlines got in there.</p>
+<p>Start by removing all of the newlines in your document; this will leave you with the actual, very long barcode that needs reprinting. For example, suppose you were originally given this document:</p>
+<pre><code>rro??
+?g
+?g???
+??r?????
+??g?
+??
+yy?v?o
+???v
+b?g??
+?y??v?or
+????r?o
+??
+?????
+?r??v?r
+</code></pre>
+<p>Removing the extra whitespace leaves you with this long barcode:</p>
+<pre><code>rro???g?g?????r???????g???yy?v?o???vb?g???y??v?or????r?o????????r??v?r</code></pre>
+<p>You still need to find the shortest sequence of instructions which causes the printer to eventually produce the barcode. In this example, this requires a minimum of <code><em>16</em></code> instructions, such as <code>rrovbrgogryybvro</code>.</p>
+<p><em>What is the fewest number of instructions required to reprint the single giant barcode?</em></p>
+</article>
+<p>Your puzzle answer was <code>1729</code>.</p><p class="day-success">Both parts of this puzzle are complete! They provide two gold stars: **</p>
+<p>At this point, you should <a href="/2026">return to your Advent calendar</a> and try another puzzle.</p>
+<p>If you still want to see it, you can <a href="4/input" target="_blank">get your puzzle input</a>.</p>
 <p>You can also <span class="share">[Share<span class="share-content">on
-  <a href="https://bsky.app/intent/compose?text=%22Perilous+Pier%22+%2D+Day+4+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F4" target="_blank">Bluesky</a>
-  <a href="https://twitter.com/intent/tweet?text=%22Perilous+Pier%22+%2D+Day+4+%2D+Advent+of+Code+2026&amp;url=https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F4&amp;related=ericwastl&amp;hashtags=AdventOfCode" target="_blank">Twitter</a>
-  <a href="javascript:void(0);" onclick="var ms; try{ms=localStorage.getItem('mastodon.server')}finally{} if(typeof ms!=='string')ms=''; ms=prompt('Mastodon Server?',ms); if(typeof ms==='string' && ms.length){this.href='https://'+ms+'/share?text=%22Perilous+Pier%22+%2D+Day+4+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F4';try{localStorage.setItem('mastodon.server',ms);}finally{}}else{return false;}" target="_blank">Mastodon</a
+  <a href="https://bsky.app/intent/compose?text=I%27ve+completed+%22Perilous+Pier%22+%2D+Day+4+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F4" target="_blank">Bluesky</a>
+  <a href="https://twitter.com/intent/tweet?text=I%27ve+completed+%22Perilous+Pier%22+%2D+Day+4+%2D+Advent+of+Code+2026&amp;url=https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F4&amp;related=ericwastl&amp;hashtags=AdventOfCode" target="_blank">Twitter</a>
+  <a href="javascript:void(0);" onclick="var ms; try{ms=localStorage.getItem('mastodon.server')}finally{} if(typeof ms!=='string')ms=''; ms=prompt('Mastodon Server?',ms); if(typeof ms==='string' && ms.length){this.href='https://'+ms+'/share?text=I%27ve+completed+%22Perilous+Pier%22+%2D+Day+4+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F4';try{localStorage.setItem('mastodon.server',ms);}finally{}}else{return false;}" target="_blank">Mastodon</a
 ></span>]</span> this puzzle.</p>
 </main>
 

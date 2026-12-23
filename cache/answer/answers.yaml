@@ -265,3 +265,12 @@ cache:
       3:
         level1: "352"
         level2: "1794"
+      4:
+        level1: "7990"
+        level2: "1729"
+      5:
+        level1: "17816"
+        level2: "39998223"
+      6:
+        level1: "1492"
+        level2: null
